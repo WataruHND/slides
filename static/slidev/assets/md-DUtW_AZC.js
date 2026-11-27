@@ -1,0 +1,16 @@
+import{t as e}from"./StructureVisual-M2XZewgw.js";import{t}from"./slidev/CodeBlockWrapper-kXnIEDfT.js";import{$ as n,E as r,R as i,S as a,X as o,_ as s,g as c,x as l,yt as u}from"./modules/shiki-Isnna_31.js";import{t as d}from"./talk-u30jP7Y-.js";import{H as f,U as p}from"./useNav-CHZfriQr.js";var m={class:`split`},h={__name:`slides.md__slidev_25`,setup(h){let{$slidev:g,$nav:_,$clicksContext:v,$clicks:y,$page:b,$renderContext:x,$frontmatter:S}=p();return v.setup(),(p,h)=>{let g=t,_=e;return i(),s(d,n(r(u(f)(u(S),24))),{default:o(()=>[c(`div`,m,[c(`div`,null,[a(g,{title:``,ranges:[]},{default:o(()=>[...h[0]||=[c(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[c(`code`,{class:`language-md`},[c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#79B8FF`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#005CC5`,"--shiki-light-font-weight":`bold`}},`---`)]),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#DBD7CAEE`,"--shiki-light":`#393A34`}},`theme: default`)]),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#DBD7CAEE`,"--shiki-light":`#393A34`}},`title: 資料全体のタイトル`)]),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#4D9375`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#1C6B48`,"--shiki-light-font-weight":`bold`}},`---`)]),l(`
+`),c(`span`,{class:`line`}),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#666666`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#999999`,"--shiki-light-font-weight":`bold`}},`#`),c(`span`,{style:{"--shiki-dark":`#4D9375`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#1C6B48`,"--shiki-light-font-weight":`bold`}},` 最初のスライド`)]),l(`
+`),c(`span`,{class:`line`}),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#DBD7CAEE`,"--shiki-light":`#393A34`}},`本文を書く`)]),l(`
+`),c(`span`,{class:`line`}),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#758575DD`,"--shiki-light":`#A0ADA0`}},`<!-- 発表者ノート -->`)]),l(`
+`),c(`span`,{class:`line`}),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#79B8FF`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#005CC5`,"--shiki-light-font-weight":`bold`}},`---`)]),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#DBD7CAEE`,"--shiki-light":`#393A34`}},`layout: center`)]),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#4D9375`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#1C6B48`,"--shiki-light-font-weight":`bold`}},`---`)]),l(`
+`),c(`span`,{class:`line`}),l(`
+`),c(`span`,{class:`line`},[c(`span`,{style:{"--shiki-dark":`#666666`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#999999`,"--shiki-light-font-weight":`bold`}},`#`),c(`span`,{style:{"--shiki-dark":`#4D9375`,"--shiki-dark-font-weight":`bold`,"--shiki-light":`#1C6B48`,"--shiki-light-font-weight":`bold`}},` 二枚目のスライド`)])])],-1)]]),_:1})]),c(`div`,null,[a(_,{kind:`settings`}),h[1]||=c(`p`,{class:`small`},[l(`先頭の設定：資料全体と一枚目`),c(`br`),l(`ページ設定：そのページのレイアウト`),c(`br`),l(`ノート：HTMLコメントの補足`)],-1)])])]),_:1},16)}}};export{h as default};

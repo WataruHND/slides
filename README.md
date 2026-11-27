@@ -1,5 +1,11 @@
 # Slides
 
+## Slidev紹介資料
+
+- [Slidev解説資料](https://wataruhnd.github.io/slides/slidev/) — 作者: wataru honda
+- 技術紹介・PowerPointとMarpとの使い分け・技術Appendixを含む資料。
+- `static/slidev/` にノートを除外したビルドを保存し、既存資料と合わせてPagesへ配信。
+
 ## 調査資料
 
 - [Generative UIからA2UIへ](https://wataruhnd.github.io/slides/search/a2ui/) — ソース: `search/a2ui/`

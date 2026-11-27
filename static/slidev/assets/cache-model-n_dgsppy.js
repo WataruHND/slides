@@ -1,0 +1,1 @@
+function e(){return{cached:!1,source:`未取得`,requests:0,value:``}}function t(e){return e.cached?{...e,source:`キャッシュ`}:{cached:!0,source:`模擬サーバー`,requests:e.requests+1,value:`Slidev入門`}}function n(e){return{...e,cached:!1,source:`未取得`,value:``}}function r(n){if(n<1)return e();let r=t(e());return n>=3?t(r):r}export{r as i,e as n,t as r,n as t};
