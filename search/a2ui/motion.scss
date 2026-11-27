@@ -1,0 +1,22 @@
+@use '@carbon/styles/scss/motion';
+
+.talk .talk-prose { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+.talk .concept-figure { flex: 1; min-height: 0; margin: 0; }
+.concept-figure svg { width: 100%; height: 100%; overflow: visible; }
+.concept-node rect { fill: var(--cds-layer-01); stroke: var(--cds-border-strong-01); transition: fill motion.$duration-moderate-01 motion.motion(standard, productive), stroke motion.$duration-moderate-01 motion.motion(standard, productive); }
+.concept-node.active rect { fill: var(--cds-highlight); stroke: var(--cds-link-primary); }
+.concept-node text { fill: var(--cds-text-primary); font: 400 15px 'IBM Plex Sans JP',sans-serif; }
+.concept-node .node-title { font-size: 19px; font-weight: 600; }
+.concept-node line { stroke: var(--cds-border-subtle-01); }
+.concept-edge path { fill: none; stroke: var(--cds-border-strong-01); stroke-width: 2; transition: stroke motion.$duration-moderate-01 motion.motion(standard, productive); }
+.concept-edge.active path { stroke: var(--cds-link-primary); }
+.concept-edge text { fill: var(--cds-text-secondary); font: 400 12px 'IBM Plex Sans JP',sans-serif; }
+.talk .booking-form { transition: opacity motion.$duration-fast-02 motion.motion(entrance, productive), transform motion.$duration-moderate-02 motion.motion(entrance, productive); }
+.talk .booking-form.not-yet { transition-timing-function: motion.motion(exit, productive); }
+.talk .message-steps span { transition: opacity motion.$duration-fast-02 motion.motion(standard, productive), border-color motion.$duration-moderate-01 motion.motion(standard, productive); }
+.talk .booking-demo .cds--btn--primary { background-color: var(--cds-button-primary, #0f62fe); color: var(--cds-text-on-color, #ffffff); }
+.fade-enter-active { transition-duration: motion.$duration-moderate-02 !important; transition-timing-function: motion.motion(entrance, productive) !important; }
+.fade-leave-active { transition-duration: motion.$duration-fast-02 !important; transition-timing-function: motion.motion(exit, productive) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .concept-figure *, .booking-demo *, .fade-enter-active, .fade-leave-active { transition: none !important; animation: none !important; }
+}
